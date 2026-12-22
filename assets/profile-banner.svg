@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#07152e"/>
+<stop offset="55%" stop-color="#123b59"/>
+<stop offset="100%" stop-color="#087e8b"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+<circle cx="1030" cy="70" r="150" fill="#20d9d2" opacity=".10"/>
+<text x="65" y="105" fill="#67e8f9" font-family="Arial" font-size="22">HELLO, I'M</text>
+<text x="65" y="165" fill="#ffffff" font-family="Arial" font-size="46" font-weight="bold">BISWAPRAKASH JENA</text>
+<text x="68" y="215" fill="#d6f5ff" font-family="Arial" font-size="23">FULL STACK DEVELOPER | AI &amp; AUTOMATION</text>
+</svg>
