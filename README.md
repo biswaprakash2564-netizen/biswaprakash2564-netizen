@@ -1,13 +1,16 @@
-
 # 👋 Hey, I'm Biswaprakash Jena
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=FULL%20STACK%20%26%20AI%20DEVELOPER&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Biswaprakash AI Developer Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Automation+Enthusiast;Python+%7C+AI+%7C+Machine+Learning;Building+Smart+Digital+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Full+Stack+Developer;AI+Automation+Enthusiast;Python+%7C+AI+%7C+Machine+Learning;Building+Smart+Digital+Solutions" />
 
 ### 🚀 Full Stack Developer | AI Automation | Python | AI/ML
+
+🎓 MCA Graduate (2025) • 💻 Software Developer • 🤖 AI Enthusiast
+
+</div>
 
 🎓 MCA Graduate (2025) • 💻 Software Developer • 🤖 AI Enthusiast
 
